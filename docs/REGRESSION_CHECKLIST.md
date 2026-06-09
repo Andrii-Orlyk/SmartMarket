@@ -17,6 +17,13 @@ Use before tagging a release or publishing to GitHub.
 - [ ] No self-rating wording in public docs
 - [ ] CI described as configured, not green until remote Actions pass
 - [ ] Demo evidence screenshots present under `docs/assets/screenshots/`
+- [ ] Optional demo video present under `docs/assets/demo/` if included in release
+- [ ] Refresh visual evidence before major public release:
+
+```bash
+bash scripts/capture-demo-screenshots.sh
+bash scripts/capture-demo-video.sh
+```
 
 ## Automated checks
 
@@ -49,6 +56,7 @@ Or run:
 
 ```bash
 bash scripts/capture-demo-screenshots.sh
+bash scripts/capture-demo-video.sh
 ```
 
 ## Backup workflow

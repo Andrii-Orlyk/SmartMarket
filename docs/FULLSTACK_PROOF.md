@@ -85,11 +85,19 @@ Verified via API smoke and live browser review:
 
 ## Visual evidence
 
-Screenshots under `docs/assets/screenshots/` were captured from local live API mode using:
+Screenshots under `docs/assets/screenshots/` and optional demo video under `docs/assets/demo/` were captured from local live API mode using:
 
 ```bash
 bash scripts/capture-demo-screenshots.sh
+bash scripts/capture-demo-video.sh
 ```
+
+Capture uses Playwright with:
+
+- deterministic viewport (`1440x1000`)
+- expected heading/text wait
+- `networkidle` where appropriate
+- additional **1500 ms stabilization delay** before each screenshot
 
 | File | Content |
 |---|---|
@@ -100,8 +108,9 @@ bash scripts/capture-demo-screenshots.sh
 | `05-orders-live.png` | Customer order history |
 | `06-admin-products-live.png` | Admin product management |
 | `07-swagger-api.png` | Swagger UI (no tokens shown) |
+| `smartmarket-fullstack-demo.mp4` | Functional live-mode flow (optional) |
 
-Screenshots contain no JWTs, secrets, or `.env` values.
+Screenshots and video contain no JWTs, secrets, or `.env` values.
 
 ## Backup and restore
 

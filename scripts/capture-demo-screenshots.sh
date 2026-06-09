@@ -42,7 +42,7 @@ for _ in $(seq 1 30); do
   sleep 2
 done
 
-echo "Capturing live demo screenshots..."
+echo "Capturing live demo screenshots with stabilization delay..."
 CAPTURE_DEMO_EVIDENCE=1 PLAYWRIGHT_BASE_URL=http://127.0.0.1:5173 \
   npx playwright test tests/e2e/demo-evidence.spec.ts --project=chromium --workers=1
 

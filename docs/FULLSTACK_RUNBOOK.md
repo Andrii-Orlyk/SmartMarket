@@ -130,3 +130,10 @@ bash scripts/restore-docker-db.sh docker/database-backups/<backup-file>.dump
 ```
 
 See `docs/DOCKER_DATA_BACKUP.md` for details.
+
+## Refresh demo evidence
+
+```bash
+bash scripts/capture-demo-screenshots.sh
+bash scripts/capture-demo-video.sh
+```

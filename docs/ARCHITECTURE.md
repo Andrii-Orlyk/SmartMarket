@@ -1,6 +1,8 @@
 # Architecture
 
-SmartMarket FullStack uses a monorepo-style layout with separate backend and frontend applications under one repository root.
+SmartMarket is one integrated full-stack repository. The backend API and React frontend are designed to run together in local live mode, with an optional MSW demo mode for UI-only review.
+
+See [FULLSTACK_SYSTEM.md](FULLSTACK_SYSTEM.md) for the integrated system overview.
 
 ## Repository structure
 

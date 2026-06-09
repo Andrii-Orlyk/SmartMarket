@@ -101,6 +101,12 @@ bash scripts/capture-demo-screenshots.sh
 
 Requires Docker API runtime and writes PNG files to `docs/assets/screenshots/`.
 
+Optional functional demo video:
+
+```bash
+bash scripts/capture-demo-video.sh
+```
+
 ## Admin endpoint smoke note
 
 `GET /api/admin/products` is not part of the admin listing contract. Admin listing uses `GET /api/products`. Protected admin routes handle mutations.
