@@ -1,0 +1,60 @@
+# Environment
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# OS
+.DS_Store
+__MACOSX/
+
+# Local IDE / local-only workflow
+.vscode/
+.idea/
+.vs/
+.cursor/
+
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+*.nupkg
+*.trx
+
+# Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+coverage/
+frontend/coverage/
+coverage-report/
+frontend/coverage-report/
+playwright-report/
+frontend/playwright-report/
+test-results/
+frontend/test-results/
+reports/
+frontend/reports/
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Docker database backups
+/docker/database-backups/*.dump
+/docker/database-backups/*.sql
+/docker/database-backups/*.backup
+!/docker/database-backups/README.md
+
+# Demo raw recordings
+docs/assets/demo/raw/
+docs/assets/demo/*.webm
+docs/assets/demo/*.mov
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
